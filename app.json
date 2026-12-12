@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "QuickHelp",
+    "slug": "quickhelp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.quickhelp.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-location",
+      "expo-status-bar"
+    ]
+  }
+}
