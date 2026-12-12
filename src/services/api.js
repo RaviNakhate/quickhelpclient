@@ -1,6 +1,7 @@
 // Centralized backend config.
 // Real phone (same Wi-Fi as PC): http://<your-PC-LAN-IP>:8000  |  Android emulator: http://10.0.2.2:8000
-export const BASE_URL = 'https://quickhelpserver.onrender.com';  // http://192.168.31.89:8000
+export const BASE_URL = "http://192.168.31.89:8000";
+// export const BASE_URL = 'https://quickhelpserver.onrender.com';
 
 let _token = null;
 let _location = null; // { state, city }

@@ -1,0 +1,6 @@
+npm install -g eas-cli
+eas --version
+
+npx eas-cli login
+npx eas-cli build:configure
+npx eas-cli build -p android --profile preview

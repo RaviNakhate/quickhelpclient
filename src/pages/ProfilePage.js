@@ -1,11 +1,12 @@
 import React, { useEffect, useState } from 'react';
-import { View, Text, ScrollView, ActivityIndicator, StyleSheet } from 'react-native';
+import { View, Text, ScrollView, ActivityIndicator, Image, StyleSheet } from 'react-native';
 import { Button } from '../components/ui';
 import LoginForm from '../components/LoginForm';
 import RegisterForm from '../components/RegisterForm';
 import ForgotPasswordForm from '../components/ForgotPasswordForm';
 import ProfileEditor from '../components/ProfileEditor';
 import { useApp } from '../context/AppContext';
+import AppLogo from '../components/AppLogo';
 
 export default function ProfilePage() {
   const { token, helper, refreshHelper } = useApp();
@@ -37,7 +38,14 @@ export default function ProfilePage() {
   } else {
     body = (
       <View style={{ marginTop: 40 }}>
-        <View style={styles.icon}><Text style={{ fontSize: 44 }}>🛠️</Text></View>
+        {/* <View style={styles.icon}> <Text style={{ fontSize: 44 }}>🛠️</Text> 
+          <Image
+                        source={require("../assets/icon.png")} // adjust path to your image
+                        style={styles.logoImage}
+                        resizeMode="contain"
+                      />
+        </View> */}
+        <AppLogo size={110} style={styles.logo} />
         <Text style={styles.title}>Are you a helper?</Text>
         <Text style={styles.sub}>Login or register to list your service and get calls from people nearby.</Text>
         <Button title="Login as Helper" onPress={() => setMode('login')} />
@@ -55,7 +63,7 @@ export default function ProfilePage() {
 
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: '#F9FAFB' },
-  icon: { alignSelf: 'center', width: 96, height: 96, borderRadius: 28, backgroundColor: '#EEF2FF', alignItems: 'center', justifyContent: 'center' },
+  logo: { alignSelf: 'center' },
   title: { textAlign: 'center', fontSize: 22, fontWeight: '800', color: '#111827', marginTop: 18 },
   sub: { textAlign: 'center', color: '#6B7280', marginTop: 8, marginBottom: 12, paddingHorizontal: 10 },
 });
